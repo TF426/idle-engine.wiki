@@ -6,3 +6,4 @@ Welcome to the idle-engine wiki!
 
 ## メモとか
 - [ゲームの仕様とかメモ](https://github.com/TF426/idle-engine/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E4%BB%95%E6%A7%98%E3%81%A8%E3%81%8B%E3%83%A1%E3%83%A2) *テーマ的なところ - @GM-Go
+- [雑なメモ](https://github.com/TF426/idle-engine/wiki/%E9%9B%91%E3%81%AA%E3%83%A1%E3%83%A2) - @kei-s16
